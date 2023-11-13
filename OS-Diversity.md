@@ -31,7 +31,7 @@ IT Technician Level 1
 - [ ] See checklist for appropriate software required for job type 
 
 ### Step 5 Remote Access
-Setup [remote](https://github.com/Ops-201-Team-Name/SOPs/blob/main/Remote%20Access.md)  access
+Setup [remote](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Remote-Access)  access
 
 ## Definitions:
 - [Thinkpad](https://www.lenovo.com/us/en/c/laptops/thinkpad/?orgRef=https%253A%252F%252Fwww.google.com%252F)
