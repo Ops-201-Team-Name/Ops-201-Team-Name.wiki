@@ -1,17 +1,17 @@
-## Purpose:
+## Purpose
 To be used before initial delivery of hardware
 
-## Scope:
+## Scope
 Organization wide
 
-## Responsibilities:
+## Responsibilities
 IT Technician Level 1
 
-## Prerequisites:
+## Prerequisites
 - Windows ISO
 - Linux ISO
 
-## Procedure:
+## Procedure
 ![PNG](https://drive.google.com/uc?id=12UOr_p5YZPreQY5wYcmesuSsmH8JMtgv)
 
 ### Step 1 Hardware
@@ -37,6 +37,6 @@ Setup [remote](https://github.com/Ops-201-Team-Name/SOPs/blob/main/Remote%20Acce
 - [Thinkpad](https://www.lenovo.com/us/en/c/laptops/thinkpad/?orgRef=https%253A%252F%252Fwww.google.com%252F)
 - [Surface](https://www.microsoft.com/en-us/surface)
 - [ISO](https://www.freecodecamp.org/news/what-is-an-iso-file-explained-in-plain-english/)
-## Revision History:
+## Revision History
 
 11/13/2023 -- "OS Diversity.md" created by Arturo Laguna
