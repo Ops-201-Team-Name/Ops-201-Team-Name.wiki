@@ -17,8 +17,8 @@ IT Technician Level 1
 ### Step 1 Hardware
 - [ ] Get the new employee's hardware
 - [ ] Check if Thinkpad or Surface
-  - Thinkpad = Linux VM
-  - Surface = Windows VM
+  - Thinkpad = Linux
+  - Surface = Windows
 
 ### Step 2 Install OS
 - Use the appropriate ISO
