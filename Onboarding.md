@@ -29,6 +29,7 @@ IT Technician Level 1
 
 ### Step 4 Add Software
 - [ ] See checklist for appropriate software required for job type 
+- [ ] Setup Email and File Sharing [Cloud-Services](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Cloud-Services)
 
 ### Step 5 Remote Access
 Setup [remote](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Remote-Access)  access
