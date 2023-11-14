@@ -14,3 +14,4 @@
 
 ### Topology
 [Topology](https://docs.google.com/document/d/1nWtBXWbwwsgx-z5yoy96dodTjf0Ph9Jk-jLDckKw69o/edit?usp=sharing)
+[OS Diversity](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/OS-Diversity)
