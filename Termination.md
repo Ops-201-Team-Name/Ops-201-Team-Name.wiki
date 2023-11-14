@@ -1,48 +1,65 @@
-# [Template] SOP:
+## Purpose
+Establish a clear and consistent process for the termination of employees. This SOP aims to ensure that terminations are conducted in a fair, transparent, and legally compliant manner, safeguarding the interests of both the company and the departing employee
 
-## Purpose:
+## Scope
+Applies to all termination processes. It encompasses involuntary terminations due to reasons such as poor performance, violation of company policies, or other justifiable causes. The scope of this SOP begins from the identification of performance or behavioral issues leading to termination and extends through the notification, exit process, and any potential appeal
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
+## Responsibilities
+Human Resources (HR) Department:
+- Initiate and lead the termination process
+- Conduct performance reviews and counseling sessions
+- Ensure legal compliance with employment laws and regulations
+- Communicate termination decisions to the employee
 
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+Supervisors/Managers:
+- Provide input and documentation on employee performance issues
+- Participate in counseling sessions with the employee
+- Collaborate with HR to make informed decisions regarding termination
 
-## Scope:
+Employee:
+- Attend counseling sessions and take corrective actions if possible
+- Return company property promptly
+- Cooperate with the exit process
 
-[What areas of the organization will be affected.]
+## Prerequisites
+Documentation:
+- Adequate documentation of performance or conduct issues leading to termination
+- Completion of performance reviews and counseling sessions
 
-## Responsibilities:
+Legal Compliance:
+- Ensure compliance with relevant employment laws and regulations
+- Verify that termination decisions adhere to company policies
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+Communication:
+- Prepare a clear and concise termination letter
+- Establish a communication plan for notifying the employee
 
-## Prerequisites:
+## Procedure
+### Step 1 Identification of Issues
+- [ ] Supervisors identify and document performance or conduct issues
+- [ ] HR reviews documentation and conducts necessary investigations
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+### Step 2 Performance Reviews and Counseling
+- [ ] HR schedules and conducts performance reviews
+- [ ] Counseling sessions are initiated for employees with identified issues
+- [ ] Employees are given the opportunity to address concerns and improve performance
 
-## Procedure:
+### Step 3 Decision-Making
+- [ ] HR, in consultation with supervisors, evaluates the outcomes of performance reviews and counseling sessions
+\
+      A decision is made regarding termination, taking into account legal requirements and company policies
+### Step 4 Notification
+- [ ] HR communicates the termination decision to the employee in a face-to-face meeting
+\
+      A termination letter, outlining the reasons for termination and the exit process, is provided to the employee
+### Step 5 Exit Process
+- [ ] Employee returns company property by [Return Deadline]
+- [ ] Final settlement of dues is processed according to company policies
+- [ ] HR conducts an exit interview if applicable
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
-
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
-
-## References:
-
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
-
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
-
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
+### Step 6 Appeal Process
+If the employee wishes to appeal, they follow the company's designated appeal process within [number of days] from the date of the termination letter
 
 ## Revision History:
 
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+11/14/2023 -- "Termination.md" created by Arturo Laguna
