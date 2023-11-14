@@ -1,5 +1,5 @@
 ### Standard Operating Procedures (SOPs)
-1. [Backup Solution](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Backup-Solutions)
+1. [Backup Solutions](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Backup-Solutions)
 2. [Data Disposal](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Data-Disposal)
 3. [User Support](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/User-Support)
 4. [Troubleshooting](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Troubleshooting)
