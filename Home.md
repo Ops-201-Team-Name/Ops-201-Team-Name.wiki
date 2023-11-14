@@ -13,5 +13,5 @@
 12. [Cloud Services](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Cloud-Services)
 
 ### Topology
-[Topology](https://docs.google.com/document/d/1nWtBXWbwwsgx-z5yoy96dodTjf0Ph9Jk-jLDckKw69o/edit?usp=sharing)
+![PNG](https://drive.google.com/uc?id=1nWtBXWbwwsgx-z5yoy96dodTjf0Ph9Jk-jLDckKw69o)
 [OS Diversity](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/OS-Diversity)
