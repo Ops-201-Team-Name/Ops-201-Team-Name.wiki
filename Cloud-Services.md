@@ -1,48 +1,67 @@
-# [Template] SOP:
+## Purpose
 
-## Purpose:
+This Standard Operating Procedure (SOP) outlines the steps for setting up user endpoints with email clients and implementing a solution for file and document sharing. The purpose is to ensure a standardized and efficient process for providing email services and facilitating collaboration through shared files within the organization.
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
+## Scope
 
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+This procedure applies to all user endpoints within the organization that require email services and the ability to collaborate by sharing files and documents.
 
-## Scope:
+## Responsibilities
 
-[What areas of the organization will be affected.]
+- **IT Department:** Responsible for implementing and maintaining the email client setup and file-sharing solution.
+- **End Users:** Responsible for following the provided guidelines for accessing email services and collaborating with shared files.
 
-## Responsibilities:
+## Prerequisites
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+- **Access Permissions:** IT personnel must have the necessary permissions to configure email services and implement file-sharing solutions.
+- **Information:** Details about the company's domain name and the chosen email provider.
 
-## Prerequisites:
+## Procedure
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+1. **Overview:**
+   - This procedure focuses on setting up user endpoints with email clients and implementing a file-sharing solution to facilitate collaboration.
 
-## Procedure:
+2. **Email Client Setup:**
+   - Flow Chart:
+     - Identify User
+     - Select Email Provider
+     - Create Email Account
+     - Configure Email Client
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+   - Steps:
+     1. Identify User:
+        - Determine the user requiring an email account.
+     2. Select Email Provider:
+        - Choose an email provider based on the company's needs.
+     3. Create Email Account:
+        - Set up an example account on the selected provider for demonstration purposes.
+     4. Configure Email Client:
+        - Connect the user's email client to the newly created email account.
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
+3. **File and Document Sharing:**
+   - Flow Chart:
+     - Identify Collaboration Needs
+     - Choose File-Sharing Solution
+     - Implement Solution
 
-## References:
+   - Steps:
+     1. Identify Collaboration Needs:
+        - Determine the requirements for file and document sharing among users.
+     2. Choose File-Sharing Solution:
+        - Select an appropriate solution for file and document sharing.
+     3. Implement Solution:
+        - Configure and deploy the chosen file-sharing solution for users.
 
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
+## References
 
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-## Definitions:
 
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
+## Definitions
 
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
+- **Policy:** "Why?"; broad, overarching guidance.
+- **SOP:** "What, when, why"; could be multiple SOPs to support a specific policy.
+- **Work Instructions:** "How"; in-depth, step-by-step directions for a particular task.
 
-## Revision History:
-
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+## Brought to you by:
+### Zachariah Woodbridge 13Nov2023
