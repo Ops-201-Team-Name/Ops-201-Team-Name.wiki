@@ -1,48 +1,74 @@
-# [Template] SOP:
+## Purpose
+Establish a systematic and efficient process for troubleshooting IT issues. This SOP aims to ensure timely resolution of technical problems, minimize downtime, and enhance the overall reliability and performance of the IT infrastructure
 
-## Purpose:
+## Scope
+Applies to all IT troubleshooting activities, encompassing hardware, software, network, and other IT-related issues. It covers the identification, reporting, analysis, and resolution of IT problems to maintain the smooth functioning of the organization's technology resources
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
+## Responsibilities
+IT Helpdesk/Support Team:
+- Receive and log IT issue reports from users
+- Prioritize and categorize reported issues
+- Troubleshoot and resolve issues within the defined service level agreements (SLAs)
+- Escalate complex issues to higher-tier support if necessary
+- Document troubleshooting steps and resolutions
 
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+IT Administrators/Engineers:
+- Provide advanced technical support for escalated issues
+- Analyze and diagnose complex IT problems
+- Collaborate with other IT teams to resolve issues
+- Implement preventive measures to avoid recurring problems
 
-## Scope:
+End Users:
+- Report IT issues promptly and accurately
+- Provide relevant information for troubleshooting
+- Follow instructions from the IT support team during troubleshooting
 
-[What areas of the organization will be affected.]
+## Prerequisites
+Documentation:
+- Maintain an up-to-date inventory of hardware and software assets
+- Document common troubleshooting procedures for reference
 
-## Responsibilities:
+Communication:
+- Establish clear communication channels for issue reporting
+- Define and communicate SLAs for issue resolution
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+Training:
+- Ensure IT support staff are trained on the latest technologies and troubleshooting techniques
 
-## Prerequisites:
+## Procedure
+### Step 1 Issue Reporting
+- [ ] End users report IT issues to the IT helpdesk through designated channels
+- [ ] Helpdesk logs and categorizes reported issues
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+### Step 2 Initial Assessment
+- [ ] Helpdesk performs an initial assessment to determine the priority and severity of the issue
+\
+      Simple issues are resolved at the helpdesk level, while more complex ones are escalated
 
-## Procedure:
+### Step 3 Troubleshooting
+- [ ] Helpdesk troubleshoots and resolves straightforward issues using predefined procedures
+\
+      Advanced issues are escalated to the appropriate IT personnel for further analysis
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+### Step 4 Resolution
+- [ ] IT personnel identify the root cause of the issue
+- [ ] Implement corrective actions to resolve the problem
+- [ ] Document the troubleshooting steps and resolutions for future reference
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
+### Step 5 Follow-Up
+- [ ] Confirm issue resolution with the end user
+- [ ] Provide additional guidance or training if needed
+- [ ] Update the helpdesk system with resolution details
 
-## References:
+### Step 6 Preventive Measures
+- [ ] IT personnel analyze recurring issues and implement preventive measures
+- [ ] Regularly update and patch software and firmware
+- [ ] Conduct training sessions for end users on common IT issues
 
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
-
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
-
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
+### Step 7 Escalation
+- [ ] Escalate unresolved or critical issues to higher-tier support or specialized teams
+- [ ] Maintain communication with end users regarding the status of escalated issues
 
 ## Revision History:
 
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+11/14/2023 -- "Troubleshooting.md" created by Arturo Laguna
