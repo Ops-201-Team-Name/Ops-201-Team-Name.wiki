@@ -13,7 +13,7 @@
 12. [Cloud Services](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Cloud-Services)
 
 ### Topology
-[Topology](https://docs.google.com/document/d/1nWtBXWbwwsgx-z5yoy96dodTjf0Ph9Jk-jLDckKw69o/edit)
+![PNG](https://drive.google.com/uc?id=1iMrGq4SKUiwfkMvYUHlDTdyGzeYOX9W4)
 
 ### Agreement Documentation
 1. [Team Agreement](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Team-Agreement)
