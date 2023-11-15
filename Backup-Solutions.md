@@ -1,5 +1,4 @@
-<details>
-<summary><strong>SOP: Backup Solution</strong></summary>
+# SOP: Backup Solutions
 
 ## Purpose
 
