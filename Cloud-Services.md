@@ -21,7 +21,7 @@ This procedure applies to all users within Team Name that require email services
      - Email Provider: Google.com
      - File-Share Provider: Google.com
 
-## Work Instructions:
+## Procedure:
 **Overview:**
    - This procedure has two parts. Part 1 gives instructions on how to setup an email account. Part 2 gives instructions on how to setup Workspace Groups and file shares.
 
