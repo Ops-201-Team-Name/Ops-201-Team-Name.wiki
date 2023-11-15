@@ -32,6 +32,7 @@ This procedure applies to all users within Team Name that require email services
      - Configure Email Client
 
    - Steps:
+[Video Guidance](https://drive.google.com/file/d/1pq_suhhlBtrG_fyLJQIxhh3nsIiF5MdB/view?usp=drive_link)
      1. Identify User:
         - When onboarding a new employee, HR must inform IT with the new employee's name, computer OS of choice, and department.
      2. Create Email Account:
@@ -46,6 +47,7 @@ This procedure applies to all users within Team Name that require email services
         - Done
 
 2. **File and Document Sharing: IT Department**
+[Video Guidance](https://drive.google.com/file/d/14HCfsBuTJbNy66iGHGow5D73f5rmT7Dx/view?usp=drive_link)
    - Flow Chart:
      - Identify Collaboration Needs
      - Choose File-Sharing Solution
