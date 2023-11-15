@@ -2,25 +2,27 @@
 
 ## Purpose:
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
-
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+The purpose of this Standard Operating Procedure (SOP) is to provide clear guidelines and instructions for the onboarding process of new users. It aims to ensure a smooth and consistent onboarding experience, covering email setup and Google Drive configuration. This SOP also serves as an example of the format for creating and organizing SOPs within the organization.
 
 ## Scope:
 
-[What areas of the organization will be affected.]
+This SOP applies to all areas of the organization where new users are being onboarded.
 
 ## Responsibilities:
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+- **Implementation:** IT Department
+- **Follow-up:** IT Department
+- **Review:** IT Manager
+- **Maintenance and Update:** IT Department
 
 ## Prerequisites:
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+- New computer with login credentials provided by IT
+- Google Account credentials (matching Windows login)
+- Permission to access Google Drive for Desktop
+- Internet connectivity
 
-## Procedure:
-
-## Work Instructions: Windows User
+## Procedure: Windows User
 **Overview:**
    - This procedure has two parts. Part 1 gives detailed login and setup instructions for a New User's Email. Part 2 provides detailed instructions for a new User's Google Drive for Desktop (a Google Workspace file share solution).
 
@@ -40,7 +42,7 @@ This document will answer the question "How will you write and organize your SOP
         - Open Chrome and select 'Already a Chrome User'
         - login with your username and password (they should be the same as your Windows login credentials)
         - Follow prompts accepting (blue box) all.
-        - Setup Chrome as your default browser - this will open the settings, simply change Edge to Chrome, and 'switch anyway'
+        - Setup Chrome as your default browser - this will open the settings, change Edge to Chrome and 'switch anyway'
         - (Optional) Verify Groups[Video Guidance](https://drive.google.com/file/d/1SClQjk8qm1xugS_QhJJVx46zCwiO_e6Y/view?usp=drive_link)
             - From Chrome, select 'Google Apps' (9 dots in top right-hand corner of Chrome) and scroll down to 'Groups'
             - Verify that the 'Groups' listed are correct.
