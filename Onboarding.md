@@ -31,6 +31,7 @@ IT Technician Level 1
 - [ ] See checklist for appropriate software required for job type 
 - [ ] Setup Email and File Sharing [Cloud-Services](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Cloud-Services)
 - [ ] Setup File [Sync](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Backup-Solutions)
+- [ ] Download and install Google Sync [Desktop](https://support.google.com/drive/answer/10838124?hl=en)
 
 ### Step 5 Remote Access
 Setup [remote](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Remote-Access)  access
