@@ -1,5 +1,5 @@
 ## Purpose
-Establish a standardized process for the purchase of Information Technology (IT) equipment and services to ensure cost-effectiveness, compliance, and alignment with the organization's IT strategy.
+This establishes a standardized process for the procurement of Information Technology (IT) equipment and services within the company. This SOP ensures transparency, efficiency, and compliance with organizational policies and relevant regulations.
 
 ## Scope
 Applies to all IT purchases. It covers hardware, software, and services necessary for the operation and improvement of the organization's IT infrastructure
