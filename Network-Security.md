@@ -1,48 +1,73 @@
-# [Template] SOP:
+# Network Infrastructure SOP:
 
 ## Purpose:
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
-
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+The purpose of this Standard Operating Procedure (SOP) is to establish guidelines and procedures for the management and maintenance of network infrastructure within a remote organization. It aims to ensure a secure, efficient, and reliable network that supports the organization's business operations. This SOP serves as a reference for the organization's IT personnel in charge of network infrastructure management.
 
 ## Scope:
 
-[What areas of the organization will be affected.]
+This SOP applies to all aspects of the organization's network infrastructure, including but not limited to routers, switches, firewalls, VPNs, and other related components. It encompasses both local and remote network configurations.
 
 ## Responsibilities:
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+- **Implementation:** IT Infrastructure Team
+- **Follow-up:** Network Administrators
+- **Review:** IT Manager
+- **Maintenance and Update:** IT Infrastructure Team
 
 ## Prerequisites:
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+- Access to network devices (routers, switches, firewalls, etc.)
+- Permission to configure network settings
+- Knowledge of the organization's network topology
+- Understanding of security protocols and policies
 
 ## Procedure:
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+1. **Overview:**
+   - This procedure outlines the steps for managing and maintaining the network infrastructure of the remote organization. It involves tasks related to the configuration, monitoring, and troubleshooting of network components.
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
+2. **Flow Chart:**
+   - Identify key components: Routers, Switches, Firewalls, VPNs.
+   - Establish connections and configurations.
+   - Implement security measures.
+   - Monitor network performance.
+   - Troubleshoot and resolve issues.
+
+3. **Tasks:**
+   1. **Identify Key Components:**
+      - Review the organization's network topology.
+      - Identify the roles of routers, switches, firewalls, and VPNs.
+      - Document the current configuration and connections.
+
+   2. **Establish Connections and Configurations:**
+      - Configure routers to establish WAN and LAN connections.
+      - Set up switches for optimal network traffic management.
+      - Configure firewalls to enforce security policies.
+      - Establish and manage VPN connections for remote access.
+
+   3. **Implement Security Measures:**
+      - Ensure all network devices have updated firmware and security patches.
+      - Configure access control lists (ACLs) on routers and firewalls.
+      - Enable encryption protocols for VPN connections.
+      - Regularly review and update security configurations.
+
+   4. **Monitor Network Performance:**
+      - Utilize network monitoring tools to track bandwidth usage.
+      - Monitor latency, packet loss, and other performance metrics.
+      - Set up alerts for unusual network activity.
+      - Regularly review logs for security incidents.
+
+   5. **Troubleshoot and Resolve Issues:**
+      - Investigate and diagnose network issues promptly.
+      - Collaborate with relevant teams to address connectivity problems.
+      - Document troubleshooting steps and resolutions.
+      - Implement preventive measures to avoid recurring issues.
 
 ## References:
 
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
-
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
 ## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
-
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
 
 ## Revision History:
 
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+- **15-Nov-2023:** SOP for Network Infrastructure created by Zachariah Woodbridge
