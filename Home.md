@@ -11,6 +11,7 @@
 10. [OS Support](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/OS-Support)
 11. [Network Security](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Network-Security)
 12. [Cloud Services](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Cloud-Services)
+13. [New User](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/New-User)
 
 ### Agreement Documentation
 1. [Team Agreement](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Team-Agreement)
