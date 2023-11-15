@@ -1,48 +1,54 @@
-# [Template] SOP:
+# Standard Operating Procedure for Operating System Support
 
-## Purpose:
+## Purpose
+To provide comprehensive and efficient operating system support to facilitate the client company’s business objectives while ensuring the security and functionality of their systems.
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
+## Scope
+This SOP applies to all IT personnel involved in provisioning, managing, and supporting operating systems for the client company’s employees.
 
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+## Responsibilities
 
-## Scope:
+### IT Provisioning Team
+- Provision and set up operating systems (Windows and Linux) on laptops according to employee requirements.
+- Install necessary software applications for remote collaboration and version control as per employee needs.
+- Ensure compatibility and functionality of cloud support solutions.
+- Set up large local backup solutions for video editors.
+- Configure and manage cloud-based data backup for video files, prioritizing archiving needs.
 
-[What areas of the organization will be affected.]
+### IT Support Team
+- Provide continuous support for OS-related issues faced by non-technical employees.
+- Ensure security measures are implemented, considering the handling of potentially sensitive information and proprietary data.
+- Monitor and maintain the performance of the operating systems and related software applications.
 
-## Responsibilities:
+## Procedure
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+### Step 1: Initial Assessment
+- Gather employee requirements for operating systems and software applications.
+- Assess the nature and sensitivity of data handled by employees.
 
-## Prerequisites:
+### Step 2: Provisioning and Setup
+- Based on requirements, provision Windows and Linux OS on laptops.
+- Install necessary software applications for collaboration, version control (if requested), and cloud support.
+- Configure large local backup solutions and set up cloud-based data backup systems.
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+### Step 3: Training and Documentation
+- Conduct training sessions for employees on basic OS functionalities, security measures, and proper use of collaboration tools.
+- Document procedures and guidelines for employees regarding data handling and security protocols.
 
-## Procedure:
+### Step 4: Ongoing Support and Monitoring
+- Provide continuous technical support to resolve OS-related issues faced by employees.
+- Monitor OS performance, ensuring updates, patches, and security measures are up-to-date.
+- Regularly assess and reinforce data security protocols, especially concerning sensitive and proprietary information.
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+### Step 5: Review and Improvement
+- Conduct periodic reviews to evaluate the effectiveness of OS support and identify areas for improvement.
+- Implement necessary enhancements based on feedback and technological advancements.
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
+## Additional Considerations
+- Regularly assess and update security measures considering the handling of potentially sensitive information and proprietary data.
+- Ensure compliance with relevant regulations regarding data protection and privacy.
+- Collaborate with the client company to refine and adapt support services based on evolving business needs.
 
-## References:
-
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
-
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
-
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
 
 ## Revision History:
-
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+11/15/2023 -- "SOP_OSSupport.md" created by Heraldo Morales
