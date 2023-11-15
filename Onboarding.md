@@ -10,6 +10,9 @@ IT Technician Level 1
 ## Prerequisites
 - Windows ISO
 - Linux ISO
+\
+Search online for the proper ISO or get it from somewhere
+- **NOTE: CONTINUE TO STEP 3 if OS is already installed**
 
 ## Procedure
 ![PNG](https://drive.google.com/uc?id=12UOr_p5YZPreQY5wYcmesuSsmH8JMtgv)
@@ -21,11 +24,16 @@ IT Technician Level 1
   - Surface = Windows
 
 ### Step 2 Install OS
-- Use the appropriate ISO
+- [ ] Create a [bootable](https://rufus.ie/en/) media with the appropriate ISO *if necessary*
+   - **NOTE: Surface may have Windows installed already. If so, CONTINUE TO STEP 3**
+- [ ] Plug in bootable media and boot from it
+  - [ ] If not working, follow the [article](https://www.lifewire.com/change-the-boot-order-in-bios-2624528)
+- [ ] Follow installation menu once it pops up
 
 ### Step 3 Add Users
 - [ ] Create Admin
-- [ ] Create Employee
+  - **NOTE: This is usually the first user created**
+- [ ] Create Employee or add another user
 
 ### Step 4 Add Software and Setup Endpoints / File Sharing
 - [ ] See checklist for appropriate software required for job type 
