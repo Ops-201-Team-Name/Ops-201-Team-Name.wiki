@@ -1,48 +1,49 @@
-# [Template] SOP:
+## Purpose
+To establish protocols and practices that effectively mitigate operating system (OS) threats, ensuring the security and integrity of the client company's systems, especially in a remote working environment.
 
-## Purpose:
+## Scope
+This SOP applies to all IT personnel responsible for managing and securing the operating systems (Windows and Linux) used by employees of the client company.
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
+## Responsibilities
 
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+### IT Security Team
+- Develop and implement OS security measures and protocols to mitigate potential threats.
+- Monitor and analyze OS vulnerabilities and threats specific to Windows and Linux systems.
+- Educate non-technical employees on basic OS threat awareness and best practices.
 
-## Scope:
+### IT Provisioning Team
+- Ensure that OS installations and configurations adhere to security guidelines and best practices.
+- Install and maintain necessary security software and firewalls on all OS systems.
+- Conduct periodic vulnerability assessments and implement necessary patches and updates.
 
-[What areas of the organization will be affected.]
+## Procedure
 
-## Responsibilities:
+### Step 1: Threat Assessment
+- Identify potential OS threats and vulnerabilities specific to Windows and Linux systems used within the organization.
+- Evaluate the impact of these threats on the remote working environment and collaboration needs.
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+### Step 2: Security Implementation
+- Implement robust firewalls, antivirus software, and intrusion detection systems on Windows and Linux OS.
+- Enforce strong password policies, multi-factor authentication, and least privilege access.
 
-## Prerequisites:
+### Step 3: Regular Updates and Patch Management
+- Establish a schedule for regular updates, patches, and security fixes for both Windows and Linux systems.
+- Ensure timely implementation of security updates to mitigate known vulnerabilities.
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+### Step 4: Employee Education and Awareness
+- Conduct regular training sessions for non-technical employees on recognizing and reporting potential OS threats.
+- Provide guidelines on safe internet browsing, email practices, and downloading protocols.
 
-## Procedure:
+### Step 5: Continuous Monitoring and Incident Response
+- Utilize monitoring tools to detect and respond to potential OS threats in real-time.
+- Develop and implement incident response plans to address any security breaches promptly.
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+## Additional Considerations
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
-
-## References:
-
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
-
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
-
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
+- Conduct periodic security audits and assessments to evaluate the effectiveness of threat mitigation measures.
+- Maintain documentation outlining security measures, updates, and incident responses for future reference and improvement.
+- Collaborate with the client company to align threat mitigation strategies with their evolving business needs.
 
 ## Revision History:
 
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+11/15/2023 -- "SOP_BackupSolution.md" created by Heraldo Morales
