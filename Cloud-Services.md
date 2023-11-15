@@ -1,44 +1,51 @@
-## Purpose
+# Cloud Services SOP:
 
-This Standard Operating Procedure (SOP) outlines the steps for setting up user endpoints with email clients and implementing a solution for file and document sharing. The purpose is to ensure a standardized and efficient process for providing email services and facilitating collaboration through shared files within the organization.
+## Purpose:
 
-## Scope
+This Standard Operating Procedure (SOP) outlines the steps for setting up user email clients and implementing file and document sharing. The purpose is to ensure a standardized and efficient process for email services and facilitate collaboration through shared files within the organization.
 
-This procedure applies to all user endpoints within the organization that require email services and the ability to collaborate by sharing files and documents.
+## Scope:
 
-## Responsibilities
+This procedure applies to all users within Team Name that require email services and the ability to collaborate by sharing files and documents.
+
+## Responsibilities:
 
 - **IT Department:** Responsible for implementing and maintaining the email client setup and file-sharing solution.
-- **End Users:** Responsible for following the provided guidelines for accessing email services and collaborating with shared files.
+- **End Users:** Responsible for following the guidelines for accessing email services, requesting access to their Group Workspace(s), and navigating the shared drive.
 
-## Prerequisites
+## Prerequisites:
 
-- **Access Permissions:** IT personnel must have the necessary permissions to configure email services and implement file-sharing solutions.
-- **Information:** Details about the company's domain name and the chosen email provider.
+- **Access Permissions:** IT personnel must have the necessary permissions to configure email services and implement file-sharing solutions on all work computers/laptops.
+- **Information:**
+     - Domain: Zachatk.com (temporary)
+     - Email Provider: Google.com
+     - File-Share Provider: Google.com
 
-## Procedure
+## Work Instructions:
+**Overview:**
+   - This procedure has two parts. Part 1 gives instructions on how to setup an email account. Part 2 gives instructions on how to setup Workspace Groups and file shares.
 
-1. **Overview:**
-   - This procedure focuses on setting up user endpoints with email clients and implementing a file-sharing solution to facilitate collaboration.
-
-2. **Email Client Setup:**
+1. **Email Setup: IT Department**
    - Flow Chart:
      - Identify User
-     - Select Email Provider
      - Create Email Account
      - Configure Email Client
 
    - Steps:
      1. Identify User:
-        - Determine the user requiring an email account.
-     2. Select Email Provider:
-        - Choose an email provider based on the company's needs.
-     3. Create Email Account:
-        - Set up an example account on the selected provider for demonstration purposes.
-     4. Configure Email Client:
-        - Connect the user's email client to the newly created email account.
+        - When onboarding a new employee, HR must inform IT with the new employee's name, computer OS of choice, and department.
+     2. Create Email Account:
+        - IT will access Google Workspace and create an account for the onboarding employee. (Admin > Users *Manage* > Add new User)
+        - Fill in all the required fields; the new employee's email should be {firstname-initial.lastname@zachatk.com e.g. Adam Smith would be a.smith@zachatk.com} leave all other fields blank.
+        - Select the newly created user and select 'Reset Password'
+        - Set the password to solarwinds123, and make sure to leave the 'Ask Users to change their password when they sign in' checked.
+     3. Configure Email Client:
+        - Login to the laptop assigned to the new employee.
+        - Open Thunderbird email client
+        - Fill in the required fields, including the email address made in step 2.
+        - Done
 
-3. **File and Document Sharing:**
+2. **File and Document Sharing: IT Department**
    - Flow Chart:
      - Identify Collaboration Needs
      - Choose File-Sharing Solution
@@ -47,21 +54,18 @@ This procedure applies to all user endpoints within the organization that requir
    - Steps:
      1. Identify Collaboration Needs:
         - Determine the requirements for file and document sharing among users.
-     2. Choose File-Sharing Solution:
-        - Select an appropriate solution for file and document sharing.
-     3. Implement Solution:
-        - Configure and deploy the chosen file-sharing solution for users.
+     2. Configure Google Workspace:
+        - Select 'Groups' from the Google Workspace dashboard.
+        - Select the appropriate Group(s) that require input and select 'add a member.'
+        - Insert the new employee's email address.
 
-## References
+## References:
 
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-
-## Definitions
+## Definitions:
 
 - **Policy:** "Why?"; broad, overarching guidance.
-- **SOP:** "What, when, why"; could be multiple SOPs to support a specific policy.
+- **SOP:** Standard Operating Procedures "What, when, why"; could be multiple SOPs to support a specific policy.
 - **Work Instructions:** "How"; in-depth, step-by-step directions for a particular task.
 
 ## Brought to you by:
-### Zachariah Woodbridge 13Nov2023
+### Zachariah Woodbridge 13-Nov-2023
