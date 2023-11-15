@@ -1,45 +1,57 @@
 ## Purpose
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
-
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+> To establishing remote access within an organization is to enable authorized individuals to connect to the corporate network and systems from outside the physical office location. 
 
 ## Scope
 
-[What areas of the organization will be affected.]
+It defines the systems, data, and resources that can be accessed remotely and sets the parameters for secure and compliant usage. 
 
 ## Responsibilities
 
-> [Tommy S Taylor II is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+> Tommy S Taylor II
+- Implementing, reviewing, following, maintaining and updating this policy 
 
 ## Prerequisites
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+> On the remote Windows system, ensure that Remote Desktop is enabled.
+- Go to "Control Panel" > "System and Security" > "System."
+- Click on "Remote settings" on the left side.
+- Under the "Remote" tab, check "Allow remote connections to this computer."
 
 ## Procedure
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+> User End points must have the proper knowledge ensuring: 
+-  Determining the Remote System's IP Address or Hostname:
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
+- Obtaining the IP address or hostname of the Windows system you want to connect to.
+- Connecting using Remote Desktop:
+
+- On your local Windows machine, press Win + R to open the Run dialog.
+- Type mstsc and press Enter to open the Remote Desktop Connection window.
+- Enter the Remote System's Address:
+
+- In the Remote Desktop Connection window, enter the IP address or hostname of the remote system in the "Computer" field.
+- Specify User Credentials:
+
+- Click on the "Show Options" button if it's available.
+- Enter the username and password of an account with the necessary permissions on the remote system.
+- Optional Settings:
+
+- You can configure additional settings under the "Display," "Local Resources," and "Experience" tabs based on your preferences.
+- Connect: Click on the "Connect" button.
+
+- Security Warning (if applicable): If it's your first time connecting to this system, you might receive a security warning. Click "Yes" to proceed.
+- Remote Desktop Session: You should now be connected to the remote Windows system and see its desktop on your local machine.
+- End the Session: To end the remote session, simply close the Remote Desktop Connection window. You can also choose to log off or disconnect within the remote session.
 
 ## References
 
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
+> https://linuxconfig.org/ubuntu-20-04-remote-desktop-access-from-windows-10
 
-- [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
-- [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
 ## Definitions:
 
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
+> Words throughout this document and procedures must be respected. 
 
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
 
 ## Revision History
 
