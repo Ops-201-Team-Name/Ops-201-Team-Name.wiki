@@ -27,7 +27,7 @@ IT Technician Level 1
 - [ ] Create Admin
 - [ ] Create Employee
 
-### Step 4 Add Software
+### Step 4 Add Software and Setup Endpoints / File Sharing
 - [ ] See checklist for appropriate software required for job type 
 - [ ] Setup Email and File Sharing [Cloud-Services](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Cloud-Services)
 
