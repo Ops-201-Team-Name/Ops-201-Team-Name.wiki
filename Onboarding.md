@@ -50,4 +50,5 @@ Setup [remote](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/wiki/Remot
 - [ISO](https://www.freecodecamp.org/news/what-is-an-iso-file-explained-in-plain-english/)
 ## Revision History
 11/13/2023 -- "OS Diversity.md" created by Arturo Laguna
+\
 11/15/2023 -- "OS Diversity.md" updated by Arturo Laguna
