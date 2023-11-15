@@ -14,7 +14,7 @@ Designed for YouTube Channel's Video Editors, facilitating seamless backup prepa
 - **Heraldo Morales:**
   - Implementing, following, reviewing, maintaining, and updating this policy.
 - **End Users:**
-  - Following email service guidelines, accessing Group Workspace(s), and shared drive usage.
+  - Follow the guidelines precisely, understand how to utilize the Backup Solutions.
 
 ## Prerequisites
 
