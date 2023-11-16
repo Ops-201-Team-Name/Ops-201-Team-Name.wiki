@@ -1,84 +1,71 @@
-# SOP: Backup Solutions
+# SOP: Backup Solution
 
-## Purpose
+## Purpose:
+To detail the seamless implementation and utilization of backup solutions with minimal user effort.
 
-The Backup Solution streamlines maintenance and utilization, requiring minimal user intervention.
+## Scope:
+This document targets the Youtube Channel's Video Editors, facilitating their usage of prepared backup solutions.
 
-## Scope
-
-Designed for YouTube Channel's Video Editors, facilitating seamless backup preparation.
-
-## Responsibilities
-
-- **Heraldo Morales:**
-  - Implementing, following, reviewing, maintaining, and updating this policy.
+## Responsibilities:
+- **Heraldo Morales:** Responsible for implementing, following, reviewing, maintaining, and updating this policy.
 - **End Users:**
-  - Follow the guidelines precisely, understand how to utilize the Backup Solutions.
+  - Precisely follow guidelines.
+  - Understand how to utilize the Backup Solutions effectively.
 
-## Prerequisites
+## Prerequisites:
+- User endpoints require a backup solution ensuring:
+  - Preservation of user data.
+  - Minimal user downtime during system failures.
+- Necessary resources: User-friendly software and cloud services.
 
-User endpoints must have a backup solution ensuring:
-- Preservation of user data.
-- Minimal user downtime during system failure.
-- Required resources: Easy-to-use software and cloud services.
+## Procedure:
 
-## Procedure
+### Freefilesync:
+#### Downloading & Installing:
+- **Windows Version:**
+  1. **Downloading Freefilesync:**
+      - Visit Freefilesync (https://freefilesync.org/) and select the appropriate version for Windows/Linux.
+      - Choose the appropriate Windows/Linux version and download.
+  2. **Installing FreeFilesync:**
+      - Follow installation prompts, customize settings if needed.
+      - Completed installation includes Realtimesync.
+- **Linux Version:**
+  1. **Downloading Freefilesync:**
+      - Visit Freefilesync (https://freefilesync.org/) and select the Linux version.
+      - Extract the downloaded file to a preferred directory (e.g., Documents).
+      - Open the terminal, enter root password for confirmation, and complete the installation process.
+      - Optional: Add to desktop for easy access.
 
-<details>
-<summary><strong>Freefilesync</strong></summary>
+#### Managing Freefilesync:
+1. **Handling UI:**
+   - Navigate through the interface to access options like Compare and Synchronize.
+   - Configure backup preferences such as file size, content, and synchronization methods.
 
-#### Downloading Freefilesync
+2. **Backup Procedure:**
+   - Use drag/drop or browsing to select files for synchronization.
+   - Initiate synchronization and monitor changes in the middle column.
 
-1. Access Freefilesync [here](https://freefilesync.org/).
-2. Choose the required version for Windows/Linux and initiate the download.
+3. **Realtimesync:**
+   - Open Realtimesync to monitor specified folders, enabling automatic notifications and command execution.
 
-#### Installing Freefilesync
+### Google Workspace:
+#### Backup using Google Workspace:
+1. **Google Drive:**
+   - Access "Drive and Docs" in Google Workspace.
+   - Create/upload files or folders and perform necessary edits/shares.
 
-1. Run the installation after downloading.
-2. Follow the installation steps, customizing settings as needed for the company.
-3. The program, including Realtimesync, will be installed on the desktop/files.
+2. **Google Vault:**
+   - Access Google Vault with admin permissions.
+   - Retain, search, and export users’ Google Workspace data.
+   - Manage Retention, Matters, and Reviews within Vault for data governance.
 
-#### Managing Freefilesync
+Regarding Linux:
+Google Drive can't be installed, but you can still access the program as usual with all the same options.
 
-- **Handling UI:**
-  - Interface options like Compare and Synchronize enable backup customization.
-  - Use cogs to select comparison criteria and synchronization preferences.
-  
-- **Backing Up Files:**
-  - Select files to synchronize and their destination, then initiate synchronization.
-  - Track changes through the displayed differences and overall progress.
+## References:
+- Freefilesync Download: https://freefilesync.org/download.php
+- Google Vault Guide: https://support.google.com/a/answer/2462365?hl=en#:~:text=Vault%20is%20an%20information%20governance,export%20users'%20Google%20Workspace%20data.
+- Google Drive Guide: https://support.google.com/a/users/answer/9310249?hl=en
 
-- **Realtimesync:**
-  - Monitor folders for changes and set automatic commands using Realtimesync.
-</details>
-
-<details>
-<summary><strong>Google Workspace</strong></summary>
-
-#### Using Google Drive
-
-1. Access Google Drive in Google Workspace.
-2. Utilize the "New+" option to create folders or upload files/documents.
-3. Edit and share files/documents within the Drive.
-
-#### Utilizing Google Vault
-
-- Requires administrator permissions.
-- Retain, search, and export users' Google Workspace data.
-- Create Retention Policies for data maintenance or secure deletion.
-</details>
-
-## References
-
-- **Freefilesync:** [Download Link](https://freefilesync.org/download.php)
-- **Google Vault:** [Documentation Link](https://support.google.com/a/answer/2462365?hl=en#:~:text=Vault%20is%20an%20information%20governance,export%20users'%20Google%20Workspace%20data.)
-- **Google Drive:** [Documentation Link](https://support.google.com/a/users/answer/9310249?hl=en)
-
-## Definitions
-
-Words used throughout this document and procedure which have specific meanings that must be respected.
-
-## Revision History
-
-- 11/23/2023 -- "SOP_BackupSolution.md" created by Heraldo Morales
-</details>
+## Revision History:
+- 11/15/2023: BackupSolution.md created by Heraldo Morales
