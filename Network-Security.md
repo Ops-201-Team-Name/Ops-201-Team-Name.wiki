@@ -90,5 +90,5 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 - **Procedures:** "How"; in-depth, step-by-step directions for a particular task.
 - **Cloudflare:** Domain hosting provider, has multiple tiers, high levels of security.
 
-## Revision History:
-- **16-Nov-2023:** SOP for Network Infrastructure created by Zachariah Woodbridge
+## Brought to you by:
+### Zachariah Woodbridge 16-Nov-2023
