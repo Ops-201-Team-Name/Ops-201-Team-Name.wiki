@@ -80,11 +80,16 @@ This SOP applies to all areas of the organization where new users are being onbo
         - Sign in (with your Google Account)
         - Accept the prompts
         - Google Drive will load up momentarily
+![Screenshot 2023-11-16 092604](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/24df65cf-4670-4275-9f9f-e3860bb45733)
         - Make sure to sync all folders that need syncing. At least, videos, documents, and pictures
         - After setup is complete, select 'Google Drive' from the taskbar, and click the cog wheel.
+![Screenshot 2023-11-16 092537](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/55a7dcf5-5c7d-4855-b462-0f09659aa0bf)
         - Select 'Google Drive: Folders from Drive' in the top left of the Google Drive Preferences
         - Select Mirror Files
+![Screenshot 2023-11-16 091614](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/a3895415-b62e-4360-92c2-e9bb1fce3a79)
         - Change Folder Location to your second drive (typically G:/) This may take a moment.
+![Screenshot 2023-11-16 091637](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/30a2b31b-b609-4e35-a76b-a67a33c2f2bb)
+![Screenshot 2023-11-16 091718](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/77a91ee5-ffc4-4d0d-a469-f7d05341cf46)
         - Save and Restart. You are Done
      2. Google Drive Test: [Video Guidance](https://drive.google.com/file/d/1gYqgYFbz81eWOzqcHsd3-TBBBAFd5EoS/view?usp=drive_link)
         - Add a file to one of the monitored folders
