@@ -22,11 +22,13 @@ This SOP applies to all areas of the organization where new users are being onbo
 - Permission to access Google Drive for Desktop
 - Internet connectivity
 
-## Procedure: Windows User
+## Procedure:
+![apps 35029 14299881443157287 51832ff2-ee23-4073-9058-b88552bc7a10](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/a4c27b41-c0cf-4e9b-9214-89bf03bf3b6f)
+
 **Overview:**
    - This procedure has two parts. Part 1 gives detailed login and setup instructions for a New User's Email. Part 2 provides detailed instructions for a new User's Google Drive for Desktop (a Google Workspace file share solution).
 
-**Email Setup: User**
+**Email Setup: Windows/Linux User**
    - Flow Chart:
      - Initial Computer Login
      - Google Login
@@ -64,7 +66,7 @@ This SOP applies to all areas of the organization where new users are being onbo
 
 **ENSURE ALL PASSWORDS HAVE BEEN CHANGED**
 
-**Google Drive: User**
+**Google Drive: Windows User**
    - Flow Chart:
      - Initial Drive for Desktop
      - Google Drive Test
