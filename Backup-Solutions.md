@@ -54,6 +54,14 @@ This document targets the Youtube Channel's Video Editors, facilitating their us
    - Access "Drive and Docs" in Google Workspace.
    - Create/upload files or folders and perform necessary edits/shares.
 
+   **Google Drive for Automatic Synchronization on Windows:**
+   - Visit the Google Drive website using a web browser and download the installer file.
+   - Run the installer, follow prompts, and sign in to your Google account.
+   - Choose folders for synchronization during the setup.
+   - The synced folder will automatically update files to your Google Drive cloud storage.
+   - Adjust settings via the Google Drive icon in the system tray for preferences like specific folders to sync, bandwidth settings, etc.
+   - Ensure the "Sync" option is enabled for automatic synchronization.
+
 2. **Google Vault:**
    - Access Google Vault with admin permissions.
    - Retain, search, and export users’ Google Workspace data.
@@ -69,3 +77,4 @@ Google Drive can't be installed, but you can still access the program as usual w
 
 ## Revision History:
 - 11/15/2023: BackupSolution.md created by Heraldo Morales
+
