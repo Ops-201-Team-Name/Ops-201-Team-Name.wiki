@@ -50,12 +50,18 @@ This SOP applies to all areas of the organization where new users are being onbo
             - Most users ought to be in one or more other groups denoting workcenters they are in. If there is an issue, please email sysadmin@zachatk.com
      3. Configure Email Client:[Video Guidance](https://drive.google.com/file/d/11uABOhvPxQZ_QNvPoK33Z5KYhuAnGNiG/view?usp=drive_link)
         - Open the Email Client (Thunderbird) - It should be a shortcut on the desktop
+
         - Fill in the required fields (full name, email, password), all should match config from section 2
+![Screenshot 2023-11-15 143237](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/557a2c8b-5957-4b10-b9c2-26c73407e5ff)
                - Make sure to use the CURRENT password for your google account
         - Verify that Thunderbird automatically selects IMAP settings for you
+![Screenshot 2023-11-15 143219](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/e388878c-c603-4063-9abf-0abbe4c3340f)
         - If IMAP works, select finished.
         - You will be asked to login to Google again, simply follow on screen prompts
         - Ensure you select to connect your calendar, and to make thunderbird your default calendar (this will allow google calendar tasks to sync with thunderbird)
+![Screenshot 2023-11-15 143258](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/b176f4e3-405e-48ec-bcda-bcbdb4b784c4)
+![Screenshot 2023-11-15 143307](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/896da3af-5493-4391-b241-2253e1b45fa6)
+
 **ENSURE ALL PASSWORDS HAVE BEEN CHANGED**
 
 **Google Drive: User**
