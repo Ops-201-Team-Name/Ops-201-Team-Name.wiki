@@ -102,9 +102,9 @@ This SOP applies to all areas of the organization where new users are being onbo
         - If not, ensure Google Drive is on, and syncing - from taskbar.
              - This app will also show the current sync status and progress
 ## References:
-[Thunderbird Documentation](https://support.mozilla.org/en-US/kb/manual-account-configuration)
-[Drive for Desktop Documentation](https://search.brave.com/search?q=google+drive+for+desktop+setup+instructions&source=desktop)
-Google Workspace Documentation](https://developers.google.com/workspace)
+[Thunderbird Documentation](https://support.mozilla.org/en-US/kb/manual-account-configuration) | 
+[Drive for Desktop Documentation](https://search.brave.com/search?q=google+drive+for+desktop+setup+instructions&source=desktop) | 
+[Google Workspace Documentation](https://developers.google.com/workspace)
 ## Revision History:
 
 15-Nov-2023 -- created by Zachariah Woodbridge
