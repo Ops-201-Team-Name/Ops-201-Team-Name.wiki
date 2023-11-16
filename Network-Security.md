@@ -31,7 +31,7 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 2. **Flow Chart:**
    - Identify key components: Routers, Switches, Firewalls, VPNs, and Cloudflare.
    - Establish connections and configurations.
-   - Implement security measures.
+   - Implement security measures using Windows Security.
    - Integrate Cloudflare services.
    - Monitor network performance.
    - Troubleshoot and resolve issues.
@@ -50,17 +50,26 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 
    3. **Implement Security Measures:**
       - Ensure all network devices have updated firmware and security patches.
+![Screenshot 2023-11-16 094512](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/e846126e-cb7f-4e18-ace4-873fc71005e7)
       - Configure access control lists (ACLs) on routers and firewalls.
       - Enable encryption protocols for VPN connections.
       - Regularly review and update security configurations.
+      - Ensure Windows Security is on (Firewall, Virus & Threat, Account Protection, App & Browser control, Device Security)
+![Screenshot 2023-11-16 093553](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/04182d22-5d24-4b59-94e1-d26fd685606b)
+
+
 
    4. **Integrate Cloudflare Services:**
       - Log in to the Cloudflare account.
-      - Configure DNS settings for domains.
-      - Implement DDoS protection and web application firewall (WAF) rules.
-      - Optimize performance using Cloudflare CDN services.
+      - Configure DNS settings for domains.\
+![Screenshot 2023-11-16 093901](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/8791cb2d-d634-45d1-a81d-406db788520b)
+![Screenshot 2023-11-16 093307](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/baa90124-d2b5-4f71-959f-63dc387a672d)
+![Screenshot 2023-11-16 093344](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/82c6d078-4fa7-4ff3-a035-e15b8cbe33c0)
+      - Implement DDoS protection and web application firewall (WAF) rules.\
+![Screenshot 2023-11-16 093850](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/f573837b-0d27-4ec2-a98d-f27d205308ae)
 
-   5. **Monitor Network Performance:**
+   5. **Monitor Network Performance: Cloudflare**
+![Screenshot 2023-11-16 094746](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/0341f811-cd29-46ab-951d-45062ba1c1ef)
       - Utilize network monitoring tools to track bandwidth usage.
       - Monitor latency, packet loss, and other performance metrics.
       - Set up alerts for unusual network activity.
@@ -77,4 +86,4 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 ## Definitions:
 
 ## Revision History:
-- **15-Nov-2023:** SOP for Network Infrastructure created by Zachariah Woodbridge
+- **16-Nov-2023:** SOP for Network Infrastructure created by Zachariah Woodbridge
