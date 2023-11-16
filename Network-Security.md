@@ -54,6 +54,7 @@ This SOP applies to all aspects of the organization's network infrastructure, in
       - Configure access control lists (ACLs) on routers and firewalls.
       - Enable encryption protocols for VPN connections.
       - Regularly review and update security configurations.
+![Screenshot 2023-11-16 132150](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/8b6bcd95-6a9d-4303-835b-534cb1d1e434)
       - Ensure Windows Security is on (Firewall, Virus & Threat, Account Protection, App & Browser control, Device Security)
 ![Screenshot 2023-11-16 093553](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/04182d22-5d24-4b59-94e1-d26fd685606b)
 
