@@ -2,11 +2,11 @@
 
 ## Purpose:
 
-The purpose of this Standard Operating Procedure (SOP) is to establish guidelines and procedures for the management and maintenance of network infrastructure within a remote organization. It aims to ensure a secure, efficient, and reliable network that supports the organization's business operations. This SOP serves as a reference for the organization's IT personnel in charge of network infrastructure management.
+The purpose of this Standard Operating Procedure (SOP) is to establish guidelines and procedures for the management and maintenance of network infrastructure within a remote organization, including the integration of Cloudflare services. It aims to ensure a secure, efficient, and reliable network that supports the organization's business operations. This SOP serves as a reference for the organization's IT personnel in charge of network infrastructure management.
 
 ## Scope:
 
-This SOP applies to all aspects of the organization's network infrastructure, including but not limited to routers, switches, firewalls, VPNs, and other related components. It encompasses both local and remote network configurations.
+This SOP applies to all aspects of the organization's network infrastructure, including but not limited to routers, switches, firewalls, VPNs, and Cloudflare integration. It encompasses both local and remote network configurations.
 
 ## Responsibilities:
 
@@ -18,26 +18,28 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 ## Prerequisites:
 
 - Access to network devices (routers, switches, firewalls, etc.)
-- Permission to configure network settings
+- Permissions to configure network settings
 - Knowledge of the organization's network topology
 - Understanding of security protocols and policies
+- Cloudflare account credentials
 
 ## Procedure:
 
 1. **Overview:**
-   - This procedure outlines the steps for managing and maintaining the network infrastructure of the remote organization. It involves tasks related to the configuration, monitoring, and troubleshooting of network components.
+   - This procedure outlines the steps for managing and maintaining the network infrastructure of the remote organization, integrating Cloudflare services. It involves tasks related to the configuration, monitoring, and troubleshooting of network components and Cloudflare settings.
 
 2. **Flow Chart:**
-   - Identify key components: Routers, Switches, Firewalls, VPNs.
+   - Identify key components: Routers, Switches, Firewalls, VPNs, and Cloudflare.
    - Establish connections and configurations.
    - Implement security measures.
+   - Integrate Cloudflare services.
    - Monitor network performance.
    - Troubleshoot and resolve issues.
 
 3. **Tasks:**
    1. **Identify Key Components:**
       - Review the organization's network topology.
-      - Identify the roles of routers, switches, firewalls, and VPNs.
+      - Identify the roles of routers, switches, firewalls, VPNs, and Cloudflare.
       - Document the current configuration and connections.
 
    2. **Establish Connections and Configurations:**
@@ -52,13 +54,19 @@ This SOP applies to all aspects of the organization's network infrastructure, in
       - Enable encryption protocols for VPN connections.
       - Regularly review and update security configurations.
 
-   4. **Monitor Network Performance:**
+   4. **Integrate Cloudflare Services:**
+      - Log in to the Cloudflare account.
+      - Configure DNS settings for domains.
+      - Implement DDoS protection and web application firewall (WAF) rules.
+      - Optimize performance using Cloudflare CDN services.
+
+   5. **Monitor Network Performance:**
       - Utilize network monitoring tools to track bandwidth usage.
       - Monitor latency, packet loss, and other performance metrics.
       - Set up alerts for unusual network activity.
       - Regularly review logs for security incidents.
 
-   5. **Troubleshoot and Resolve Issues:**
+   6. **Troubleshoot and Resolve Issues:**
       - Investigate and diagnose network issues promptly.
       - Collaborate with relevant teams to address connectivity problems.
       - Document troubleshooting steps and resolutions.
@@ -69,5 +77,4 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 ## Definitions:
 
 ## Revision History:
-
 - **15-Nov-2023:** SOP for Network Infrastructure created by Zachariah Woodbridge
