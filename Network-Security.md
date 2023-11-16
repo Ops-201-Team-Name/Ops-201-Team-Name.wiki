@@ -57,8 +57,6 @@ This SOP applies to all aspects of the organization's network infrastructure, in
       - Ensure Windows Security is on (Firewall, Virus & Threat, Account Protection, App & Browser control, Device Security)
 ![Screenshot 2023-11-16 093553](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/04182d22-5d24-4b59-94e1-d26fd685606b)
 
-
-
    4. **Integrate Cloudflare Services:**
       - Log in to the Cloudflare account.
       - Configure DNS settings for domains.\
@@ -84,6 +82,13 @@ This SOP applies to all aspects of the organization's network infrastructure, in
 ## References:
 [Cloudflare Documentation](https://developers.cloudflare.com/)
 [Windows Security Documentation](https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963)
+
+## Definitions:
+
+- **Policy:** "Why?"; broad, overarching guidance.
+- **SOP:** Standard Operating Procedures "What, when, why"; could be multiple SOPs to support a specific policy.
+- **Procedures:** "How"; in-depth, step-by-step directions for a particular task.
+- **Cloudflare:** Domain hosting provider, has multiple tiers, high levels of security.
 
 ## Revision History:
 - **16-Nov-2023:** SOP for Network Infrastructure created by Zachariah Woodbridge
