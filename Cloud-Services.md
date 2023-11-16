@@ -62,12 +62,15 @@ This procedure applies to all users within Team Name that require email services
         - Insert the new employee's email address.
 
 ## References:
+[Thunderbird Documentation](https://support.mozilla.org/en-US/kb/manual-account-configuration) | 
+[Drive for Desktop Documentation](https://search.brave.com/search?q=google+drive+for+desktop+setup+instructions&source=desktop) | 
+[Google Workspace Documentation](https://developers.google.com/workspace)
 
 ## Definitions:
 
 - **Policy:** "Why?"; broad, overarching guidance.
 - **SOP:** Standard Operating Procedures "What, when, why"; could be multiple SOPs to support a specific policy.
-- **Work Instructions:** "How"; in-depth, step-by-step directions for a particular task.
+- **Procedures:** "How"; in-depth, step-by-step directions for a particular task.
 
 ## Brought to you by:
 ### Zachariah Woodbridge 13-Nov-2023
