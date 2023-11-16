@@ -27,7 +27,7 @@ This SOP applies to all areas of the organization where new users are being onbo
 **Overview:**
    - This procedure has two parts. Part 1 gives detailed login and setup instructions for a New User's Email. Part 2 provides detailed instructions for a new User's Google Drive for Desktop (a Google Workspace file share solution).
 
-**Email Setup: Windows/Linux User**
+**Email Setup: Windows/Linux User**\
 ![thunderbirdlogo](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/8ee66279-d3b8-4e3e-bd0a-26e10f0ebed3)
    - Flow Chart:
      - Initial Computer Login
@@ -66,7 +66,7 @@ This SOP applies to all areas of the organization where new users are being onbo
 
 **ENSURE ALL PASSWORDS HAVE BEEN CHANGED**
 
-**Google Drive: Windows User**
+**Google Drive: Windows User**\
 ![drivelogo](https://github.com/Ops-201-Team-Name/Ops-201-Team-Name/assets/94998630/4ac7614a-dfa1-475c-bf72-8604df8cc040)
    - Flow Chart:
      - Initial Drive for Desktop
