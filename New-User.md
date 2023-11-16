@@ -105,6 +105,15 @@ This SOP applies to all areas of the organization where new users are being onbo
 [Thunderbird Documentation](https://support.mozilla.org/en-US/kb/manual-account-configuration) | 
 [Drive for Desktop Documentation](https://search.brave.com/search?q=google+drive+for+desktop+setup+instructions&source=desktop) | 
 [Google Workspace Documentation](https://developers.google.com/workspace)
-## Revision History:
 
-15-Nov-2023 -- created by Zachariah Woodbridge
+## Definitions:
+
+- **Policy:** "Why?"; broad, overarching guidance.
+- **SOP:** Standard Operating Procedures "What, when, why"; could be multiple SOPs to support a specific policy.
+- **Procedures:** "How"; in-depth, step-by-step directions for a particular task.
+- **Thunderbird Email Client:** Email client that works in both Linux and Windows OSs.
+- **Drive for Desktop:** A file-sharing and backup solution from Google. Is locally hosted software that provides data sync and integrity services
+- **Google Workspace:** Remotely hosted collaboration suite, provides high availability, reliability, and organizational services.
+
+## Brought to you by:
+### Zachariah Woodbridge 16-Nov-2023
