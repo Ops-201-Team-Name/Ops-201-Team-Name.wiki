@@ -77,4 +77,3 @@ Google Drive can't be installed, but you can still access the program as usual w
 
 ## Revision History:
 - 11/15/2023: BackupSolution.md created by Heraldo Morales
-
